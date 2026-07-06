@@ -1,0 +1,6 @@
+{
+  "name": "Ресторан Фрунзе",
+  "description": "Официальный сайт ресторана Фрунзе в Москве у метро Южная (ТРЦ Глобал Сити). Меню, интерактивное бронирование столов и виртуальный консьерж.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
